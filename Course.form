@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="StudentResultManagement.Course">
+  <grid id="27dc6" binding="panel" layout-manager="GridLayoutManager" row-count="12" column-count="6" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="630" height="401"/>
+    </constraints>
+    <properties>
+      <background color="-14734806"/>
+      <foreground color="-458758"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="8b3c4" class="javax.swing.JLabel" binding="heading">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="6" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1615360"/>
+          <foreground color="-458758"/>
+          <text value="Student Result Management"/>
+        </properties>
+      </component>
+      <vspacer id="f06bc">
+        <constraints>
+          <grid row="4" column="5" row-span="7" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+        </constraints>
+      </vspacer>
+      <component id="af6a5" class="javax.swing.JLabel" binding="courseNameLab">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-458758"/>
+          <text value="Course Name : "/>
+        </properties>
+      </component>
+      <component id="6b00f" class="javax.swing.JTextField" binding="courceName">
+        <constraints>
+          <grid row="4" column="1" row-span="2" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="18bd" class="javax.swing.JLabel" binding="durationLab">
+        <constraints>
+          <grid row="5" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-458758"/>
+          <text value="Duration : "/>
+        </properties>
+      </component>
+      <component id="f22d5" class="javax.swing.JTextField" binding="duration">
+        <constraints>
+          <grid row="6" column="1" row-span="2" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="d68ad" class="javax.swing.JLabel" binding="chargsLab">
+        <constraints>
+          <grid row="7" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-458758"/>
+          <text value="Charges : "/>
+        </properties>
+      </component>
+      <component id="954d0" class="javax.swing.JTextField" binding="charges">
+        <constraints>
+          <grid row="8" column="1" row-span="2" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="7d885" class="javax.swing.JLabel" binding="descriptionLab">
+        <constraints>
+          <grid row="9" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-458758"/>
+          <text value="Description : "/>
+        </properties>
+      </component>
+      <component id="10156" class="javax.swing.JTextArea" binding="description">
+        <constraints>
+          <grid row="10" column="1" row-span="1" col-span="1" vsize-policy="6" hsize-policy="6" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="50"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="2b6f5" class="javax.swing.JLabel" binding="courseHeading">
+        <constraints>
+          <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-14818048"/>
+          <text value="Manage Course Details"/>
+        </properties>
+      </component>
+      <component id="82f3a" class="javax.swing.JLabel" binding="status">
+        <constraints>
+          <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1768192"/>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="cd5" class="javax.swing.JButton" binding="saveBtn">
+        <constraints>
+          <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15419369"/>
+          <foreground color="-13488853"/>
+          <text value="Save"/>
+        </properties>
+      </component>
+      <component id="bd5b4" class="javax.swing.JButton" binding="updateBtn">
+        <constraints>
+          <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-12524077"/>
+          <foreground color="-458758"/>
+          <text value="Update"/>
+        </properties>
+      </component>
+      <component id="2331a" class="javax.swing.JButton" binding="deleteBtn">
+        <constraints>
+          <grid row="11" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1768192"/>
+          <foreground color="-458758"/>
+          <text value="Delete"/>
+        </properties>
+      </component>
+      <component id="6cda9" class="javax.swing.JButton" binding="clearBtn">
+        <constraints>
+          <grid row="11" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-13488853"/>
+          <foreground color="-458758"/>
+          <text value="Clear"/>
+        </properties>
+      </component>
+      <component id="beb77" class="javax.swing.JLabel" binding="sCourseNameLab">
+        <constraints>
+          <grid row="4" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-131078"/>
+          <text value="Course Name : "/>
+        </properties>
+      </component>
+      <component id="40c55" class="javax.swing.JTextField" binding="sCourseName">
+        <constraints>
+          <grid row="4" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="d800" class="javax.swing.JButton" binding="searchBtn">
+        <constraints>
+          <grid row="4" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-14703951"/>
+          <foreground color="-131078"/>
+          <text value="Search"/>
+        </properties>
+      </component>
+      <component id="7ca36" class="javax.swing.JTable" binding="table">
+        <constraints>
+          <grid row="6" column="3" row-span="1" col-span="1" vsize-policy="6" hsize-policy="6" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="50"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="74870" class="javax.swing.JLabel" binding="courseIdLab">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-458758"/>
+          <text value="Course ID : "/>
+        </properties>
+      </component>
+      <component id="3bb7c" class="javax.swing.JTextField" binding="courseid">
+        <constraints>
+          <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <scrollpane id="71960" binding="scrollPane">
+        <constraints>
+          <grid row="7" column="3" row-span="1" col-span="1" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children/>
+      </scrollpane>
+    </children>
+  </grid>
+</form>
